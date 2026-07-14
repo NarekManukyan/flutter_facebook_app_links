@@ -1,11 +1,13 @@
 name: flutter_facebook_app_links
 description: A Flutter plugin to catch deferred deep links from Facebbok ads with FB App Links SDK.
-version: 3.1.0
+version: 3.2.0
 homepage: https://github.com/Mapk26/flutter_facebook_app_links
 
 environment:
   sdk: ">=3.2.2 <4.0.0"
-  flutter: ">=3.2.2"
+  # 3.38.0 is the floor for the UIScene plugin APIs
+  # (FlutterSceneLifeCycleDelegate / registrar.addSceneDelegate).
+  flutter: ">=3.38.0"
 
 dependencies:
   flutter:

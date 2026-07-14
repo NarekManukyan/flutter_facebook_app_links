@@ -1,16 +1,24 @@
-## 3.1.0
+## 3.2.0
+* iOS: Swift Package Manager support (adds `ios/flutter_facebook_app_links/Package.swift`,
+  depends on `facebook-ios-sdk` 18.x so it shares a single Facebook SDK copy with
+  other SwiftPM plugins instead of colliding via CocoaPods).
+* iOS: migrate plugin to pure Swift (remove Obj-C shim) and shared source layout.
+* iOS: UIScene lifecycle support (`FlutterSceneLifeCycleDelegate` +
+  `registrar.addSceneDelegate`) per Flutter's UIScene migration; requires Flutter >= 3.38.0.
+
+## 3.1.0
 * Android: MinSDK 21, CompileSDK 35
 * Android Facebook SDK 18.1.3
 * Update example folder
 
-## 3.0.8
+## 3.0.8
 * FBSDKCoreKit 17.4- -> 18.0
 
-## 3.0.3
+## 3.0.3
 * FBSDKCoreKit 16.0- -> 17.4
 * Added methos activateSDK()
 
-## 3.0.2
+## 3.0.2
 * initFBLinks() now returns, for Android, an empty String when the deferred link is not available. 
 Before this update, the method could return a null value in case of errors.
 For iOS use method getDeepLink().
